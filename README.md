@@ -1,16 +1,52 @@
-# Iris Flower Classification (Streamlit)
+# Iris Flower Classification Using Machine Learning
 
-A small machine-learning classification project that uses the built-in Iris dataset. It compares Logistic Regression, Decision Tree, Random Forest, and a tuned Random Forest; selects the best test-accuracy model; saves it with Joblib; and provides a browser-based prediction interface.
+## Project Overview
+This project focuses on predicting the species of Iris flowers using Machine Learning classification algorithms. It uses four flower measurements to identify the flower species.
 
-## Files
-- `app.py` — complete Streamlit application
-- `requirements.txt` — Python dependencies
+## Objective
+To select, train, compare and fine-tune classification algorithms and deploy the best-performing model through a Streamlit web application.
 
-## Deploy on Streamlit Community Cloud
-1. Create a **public** GitHub repository.
-2. Upload `app.py` and `requirements.txt` to the repository root.
-3. Sign in at https://share.streamlit.io/ with GitHub and authorize access to the repository.
-4. Choose **Create app**, select the repository, branch (`main`), and main file path (`app.py`), then click **Deploy**.
-5. Streamlit Community Cloud will build the app and provide a public `*.streamlit.app` URL.
+## Dataset
+The Iris dataset is obtained from the Scikit-learn library.
 
-The app trains the models on its first startup; no separate dataset or model file needs to be uploaded.
+It contains three flower species:
+- Iris Setosa
+- Iris Versicolor
+- Iris Virginica
+
+Features:
+- Sepal Length
+- Sepal Width
+- Petal Length
+- Petal Width
+
+## Algorithms Used
+1. Logistic Regression
+2. Decision Tree Classifier
+3. Random Forest Classifier
+4. Tuned Random Forest using GridSearchCV
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Joblib
+
+## Features
+- Dataset exploration
+- Data preprocessing
+- Training and testing
+- Algorithm performance comparison
+- Hyperparameter tuning
+- Model evaluation
+- Model saving using Joblib
+- Interactive flower prediction interface
+
+## Deployment
+The application is deployed using Streamlit Community Cloud.
+
+## Conclusion
+The project successfully demonstrates machine learning algorithm selection, model comparison, hyperparameter tuning and local web application deployment for Iris flower classification.
